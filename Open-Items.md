@@ -4,6 +4,9 @@
  * Node?
  * Docker?
  * Mongo?
+ * Restify?
+ * Nginx?
+ * Varnish?
 
 1. Define scope
 
@@ -18,3 +21,6 @@
  * Template
  * Dos & Donts
  * When
+
+1. Project structure
+
