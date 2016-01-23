@@ -1,3 +1,8 @@
+1. Who are we?
+
+ * Name
+ * Rules
+
 1. App stack
 
  * Angular 2?
