@@ -1,5 +1,3 @@
-# Restify
-
 Source: http://restify.com/
 
 ## Run
