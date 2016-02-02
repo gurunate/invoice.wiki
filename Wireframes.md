@@ -1,5 +1,3 @@
-# Wireframes
-
 ## Main Screen
 ![Main Screen.png](https://bitbucket.org/repo/47pad8/images/1250966191-Main%20Screen.png)
 
