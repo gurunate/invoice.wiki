@@ -1,5 +1,3 @@
-# Welcome
-
 ## Architecture
 
 *Diagrams Needed*:
