@@ -1,5 +1,3 @@
-# HAPI #
-
 **Source:** http://hapijs.com/
 
 ## Run ##
