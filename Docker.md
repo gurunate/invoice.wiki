@@ -1,5 +1,3 @@
-# Docker
-
 ## Install Docker
 
 **Source:** https://docs.docker.com/installation/ubuntulinux/
